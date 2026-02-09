@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatPi - Login</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../CSS/app.css" />
+    <link
+      class="icon"
+      rel="icon"
+      type="image/png/svg"
+      href="../Assist/user-lock-white.svg"
+      style="
+        .icon {
+          color: #ffffff;
+        }
+      "
+    />
+  </head>
+  <body>
+    <div class="login-container">
+      <div class="login-card">
+        <h1>Welcome Back</h1>
+        <p>Sign in to continue to ChatPi</p>
+
+        <form>
+          <div class="input-group">
+            <input type="email" placeholder="Email" required />
+            <i class="fas fa-envelope"></i>
+          </div>
+
+          <div class="input-group">
+            <input type="password" placeholder="Password" required />
+            <i class="fas fa-lock"></i>
+          </div>
+
+          <button type="submit" class="btn-neon">Login</button>
+        </form>
+
+        <div class="divider">OR</div>
+
+        <button class="btn-neon-outline">
+          <i class="fab fa-google"></i> Sign in with Google
+        </button>
+        <button class="btn-neon-outline">
+          <i class="fab fa-github"></i> Sign in with GitHub
+        </button>
+
+        <p class="signup-link">
+          Don't have an account? <a href="signup.html">Sign Up</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

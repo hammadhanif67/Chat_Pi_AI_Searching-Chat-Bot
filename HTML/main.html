@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatPi Sigma Advanced</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../CSS/main.css" />
+
+    <link rel="icon" href="../Assist/webhook_white.svg" type="image/png" />
+  </head>
+  <body>
+    <div class="container" id="main">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div class="logo">
+          <h2>ChatPi</h2>
+          <i class="fas fa-bars toggle-sidebar"></i>
+        </div>
+
+        <!-- Menu -->
+        <div class="menu-list">
+          <div class="menu"><i class="fas fa-plus"></i> New Chat</div>
+          <div class="menu"><i class="fas fa-search"></i> Search</div>
+          <div class="menu"><i class="fas fa-book"></i> Library</div>
+        </div>
+
+        <!-- Login/Signup -->
+        <div class="auth-buttons">
+          <button id="loginBtn">Login</button>
+          <button id="signupBtn">Sign Up</button>
+        </div>
+      </div>
+
+      <!-- Main Content -->
+      <div class="main-content">
+        <!-- Header -->
+        <div class="header">
+          <div class="logo-header">ChatPi Sigma</div>
+          <div class="header-buttons">
+            <i class="fas fa-user-plus"></i>
+            <i class="fas fa-bell"></i>
+            <i class="fas fa-cog"></i>
+          </div>
+        </div>
+
+        <!-- Advanced Search Box -->
+        <div class="search-container">
+          <h1>Welcome to ChatPi Sigma</h1>
+          <p>Ask me anything, in any format!</p>
+
+          <div class="search-box">
+            <div class="search-icons">
+              <i class="fas fa-image" title="Image"></i>
+              <i class="fas fa-video" title="Video"></i>
+              <i class="fas fa-file-alt" title="Text"></i>
+              <i class="fas fa-address-book" title="Contact"></i>
+              <i class="fas fa-language" title="Translate"></i>
+              <i class="fas fa-microphone" title="Voice"></i>
+              <i class="fas fa-envelope" title="Email"></i>
+            </div>
+            <input type="text" placeholder="Search..." />
+            <i class="fas fa-search search-btn"></i>
+          </div>
+        </div>
+
+        <!-- Login / Signup Modal -->
+        <div class="auth-modal hidden" id="authModal">
+          <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modalTitle">Login</h2>
+            <form id="authForm">
+              <input type="email" placeholder="Email" required />
+              <input type="password" placeholder="Password" required />
+              <div class="remember">
+                <input type="checkbox" id="rememberMe" /><label for="rememberMe"
+                  >Remember Me</label
+                >
+              </div>
+              <button type="submit">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Optional JS -->
+    <script src="../JS/app.js"></script>
+  </body>
+</html>

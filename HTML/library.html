@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatPi Library</title>
+    <link rel="stylesheet" href="../CSS/app.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      class="icon"
+      rel="icon"
+      type="image/png/svg"
+      href="../Assist/layers-2.svg"
+      style="
+        .icon {
+          color: #ffffff;
+        }
+      "
+    />
+  </head>
+  <body>
+    <div class="library-wrapper">
+      <!-- Header -->
+      <header class="library-header">
+        <h1>ChatPi Library</h1>
+        <div class="header-controls">
+          <input
+            type="text"
+            placeholder="Search Library..."
+            class="search-input"
+          />
+          <div class="custom-select">
+            <div class="select-selected">All</div>
+            <div class="select-items select-hide">
+              <div data-value="all">All</div>
+              <div data-value="history">History</div>
+              <div data-value="favorites">Favorites</div>
+              <div data-value="prompts">Prompts</div>
+              <div data-value="tools">AI Tools</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Cards Section -->
+      <section class="cards-section">
+        <!-- Card Template -->
+        <div class="card history-card">
+          <div class="card-content">
+            <p class="card-type">History</p>
+            <h2 class="card-title">AI Evolution Timeline</h2>
+            <p class="card-text">
+              A historical overview of AI development from 1950s to present.
+            </p>
+          </div>
+          <div class="card-actions">
+            <button class="btn-favorite">★</button>
+            <button class="btn-view">View</button>
+          </div>
+        </div>
+
+        <div class="card favorite-card">
+          <div class="card-content">
+            <p class="card-type">Favorite</p>
+            <h2 class="card-title">Deep Learning Models</h2>
+            <p class="card-text">
+              Saved prompt explaining deep neural networks and architectures.
+            </p>
+          </div>
+          <div class="card-actions">
+            <button class="btn-favorite active">★</button>
+            <button class="btn-view">View</button>
+          </div>
+        </div>
+
+        <div class="card prompts-card">
+          <div class="card-content">
+            <p class="card-type">Prompt</p>
+            <h2 class="card-title">Generate Poem</h2>
+            <p class="card-text">
+              Prompt for AI to generate an epic poem in fantasy style.
+            </p>
+          </div>
+          <div class="card-actions">
+            <button class="btn-favorite">★</button>
+            <button class="btn-view">View</button>
+          </div>
+        </div>
+
+        <div class="card tools-card">
+          <div class="card-content">
+            <p class="card-type">Tool</p>
+            <h2 class="card-title">Text Summarizer</h2>
+            <p class="card-text">
+              Tool to summarize long documents into concise text.
+            </p>
+          </div>
+          <div class="card-actions">
+            <button class="btn-favorite">★</button>
+            <button class="btn-view">Use</button>
+          </div>
+        </div>
+
+        <div class="card history-card">
+          <div class="card-content">
+            <p class="card-type">History</p>
+            <h2 class="card-title">ChatPI Conversation Log</h2>
+            <p class="card-text">
+              Saved chat history with AI, useful for reference.
+            </p>
+          </div>
+          <div class="card-actions">
+            <button class="btn-favorite">★</button>
+            <button class="btn-view">View</button>
+          </div>
+        </div>
+
+        <!-- Add 15 more cards with different titles, types, and descriptions -->
+        <!-- Example cards -->
+        <div class="card prompts-card">
+          <div class="card-content">
+            <p class="card-type">Prompt</p>
+            <h2 class="card-title">Write Blog Post</h2>
+            <p class="card-text">
+              Prompt to generate a detailed tech blog post.
+            </p>
+          </div>
+          <div class="card-actions">
+            <button class="btn-favorite">★</button>
+            <button class="btn-view">View</button>
+          </div>
+        </div>
+
+        <div class="card tools-card">
+          <div class="card-content">
+            <p class="card-type">Tool</p>
+            <h2 class="card-title">Image Generator</h2>
+            <p class="card-text">
+              AI tool to generate images from textual descriptions.
+            </p>
+          </div>
+          <div class="card-actions">
+            <button class="btn-favorite">★</button>
+            <button class="btn-view">Use</button>
+          </div>
+        </div>
+        
+
+        <!-- Repeat until 20 cards -->
+      </section>
+    </div>
+    
+  </body>
+</html>
